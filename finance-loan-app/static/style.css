@@ -1,0 +1,277 @@
+/* ===== FinTrack Premium Fintech Theme ===== */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --primary: #0f172a;        /* Deep Slate Navy */
+    --primary-accent: #2563eb; /* Fintech Electric Blue */
+    --emerald: #059669;        /* Success / Paid */
+    --rose: #e11d48;           /* Remaining / High Risk */
+    --amber: #d97706;          /* Warning / Medium Risk */
+    --bg-main: #f1f5f9;        /* Clean Cool Gray */
+    --card-bg: #ffffff;
+    --text-dark: #0f172a;
+    --text-muted: #64748b;
+    --border-soft: #e2e8f0;
+    --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
+    --shadow-md: 0 10px 25px rgba(15, 23, 42, 0.07);
+    --shadow-glow: 0 10px 30px rgba(37, 99, 235, 0.12);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-main);
+    background-image: 
+        radial-gradient(at 0% 0%, rgba(37, 99, 235, 0.06) 0px, transparent 50%),
+        radial-gradient(at 100% 0%, rgba(5, 150, 105, 0.05) 0px, transparent 50%);
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+    color: var(--text-dark);
+    min-height: 100vh;
+}
+
+/* ===== Premium Navbar ===== */
+.navbar {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 60%, #1e3a8a 100%) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.15);
+    backdrop-filter: blur(12px);
+}
+
+.navbar-brand {
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    font-size: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* ===== Cards & Containers ===== */
+.card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-soft) !important;
+    border-radius: 16px !important;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+    border-color: rgba(37, 99, 235, 0.25) !important;
+}
+
+/* KPI Metric Cards */
+.card small.text-muted {
+    text-transform: uppercase;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    color: var(--text-muted) !important;
+}
+
+.metric-value {
+    font-size: 1.75rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    color: var(--primary);
+    margin-top: 6px;
+}
+
+.metric-value.text-success {
+    color: var(--emerald) !important;
+}
+
+.metric-value.text-danger {
+    color: var(--rose) !important;
+}
+
+/* Top accent strip on KPI cards */
+.row.g-3.mb-4 .col-md-4:nth-child(1) .card { border-top: 4px solid var(--primary-accent) !important; }
+.row.g-3.mb-4 .col-md-4:nth-child(2) .card { border-top: 4px solid var(--emerald) !important; }
+.row.g-3.mb-4 .col-md-4:nth-child(3) .card { border-top: 4px solid var(--rose) !important; }
+
+/* ===== Modern Pill Tabs ===== */
+.nav-tabs {
+    border-bottom: none !important;
+    background: #e2e8f0;
+    padding: 6px;
+    border-radius: 14px;
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.nav-tabs .nav-link {
+    border: none !important;
+    border-radius: 10px !important;
+    color: #475569;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 10px 18px;
+    transition: all 0.2s ease;
+}
+
+.nav-tabs .nav-link:hover {
+    color: var(--primary);
+    background: rgba(255, 255, 255, 0.5);
+}
+
+.nav-tabs .nav-link.active {
+    background: #ffffff !important;
+    color: var(--primary-accent) !important;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+}
+
+/* ===== Buttons ===== */
+.btn {
+    border-radius: 10px;
+    font-weight: 600;
+    padding: 8px 16px;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    border: none;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #1d4ed8, #1e40af);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.35);
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #059669, #047857);
+    border: none;
+    box-shadow: 0 4px 12px rgba(5, 150, 105, 0.25);
+}
+
+.btn-success:hover {
+    background: linear-gradient(135deg, #047857, #065f46);
+    transform: translateY(-1px);
+}
+
+/* ===== Form Inputs ===== */
+.form-control {
+    border-radius: 10px;
+    border: 1.5px solid var(--border-soft);
+    padding: 10px 14px;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+    background-color: #f8fafc;
+}
+
+.form-control:focus {
+    background-color: #ffffff;
+    border-color: var(--primary-accent);
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+
+.form-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #334155;
+}
+
+/* ===== Clean Fintech Table ===== */
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background-color: #f8fafc;
+    color: var(--text-muted);
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    border-bottom: 2px solid var(--border-soft);
+    padding: 14px 12px;
+}
+
+.table tbody td {
+    padding: 14px 12px;
+    font-size: 0.92rem;
+    font-weight: 500;
+    border-bottom: 1px solid #f1f5f9;
+    vertical-align: middle;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+/* ===== Badges (Status & AI Risk) ===== */
+.badge {
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.badge-risk-low {
+    background-color: #d1fae5;
+    color: #065f46;
+    border: 1px solid #a7f3d0;
+}
+
+.badge-risk-medium {
+    background-color: #fef3c7;
+    color: #92400e;
+    border: 1px solid #fde68a;
+}
+
+.badge-risk-high {
+    background-color: #ffe4e6;
+    color: #9f1239;
+    border: 1px solid #fecdd3;
+}
+
+/* ===== Modals ===== */
+.modal-content {
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 20px 50px rgba(15, 23, 42, 0.2);
+}
+
+.modal-header {
+    border-bottom: 1px solid var(--border-soft);
+    padding: 18px 24px;
+}
+
+.modal-title {
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.modal-body {
+    padding: 24px;
+}
+
+.modal-footer {
+    border-top: 1px solid var(--border-soft);
+    padding: 16px 24px;
+}
+
+/* ===== Custom Scrollbar ===== */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
